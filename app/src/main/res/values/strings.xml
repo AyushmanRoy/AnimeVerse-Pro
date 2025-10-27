@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">AnimeVerse Pro</string>
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="favorites">Favorites</string>
+    <string name="loading">Loading…</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="retry">Retry</string>
+    <string name="no_internet">No internet connection</string>
+    <string name="episodes">Episodes</string>
+    <string name="rating">Rating</string>
+    <string name="synopsis">Synopsis</string>
+    <string name="genres">Genres</string>
+    <string name="status">Status</string>
+    <string name="year">Year</string>
+    <string name="score">Score</string>
+    <string name="trailer">Trailer</string>
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="remove_from_favorites">Remove from Favorites</string>
+    <string name="no_results">No results found</string>
+    <string name="search_anime">Search anime...</string>
+</resources>
